@@ -2,24 +2,26 @@
 #include<climits>
 using namespace std;
 
-int secondLargest(int arr[], int n){
-    int first = INT_MIN;
-    int second = INT_MIN;
-    for(int i=0;i<n;i++){
-        if(arr[i]>first){
-            second = first;
-            first = arr[i];
-        }else if(arr[i]<first && arr[i]>second){
-            second = arr[i];
+class student{
+    public:
+    string name;
+    int age;
 
-        }
+    void display(){
+        cout << name << age << endl;
+    }
 
-    }return second;
-}
+};
+int main(){
+    student s1;
+    student s2;
 
-int main() {
-    int arr[] = {2, 5, 2, 8, 2, 9, 2};
-    int n = sizeof(arr) / sizeof(int);
-    cout << secondLargest(arr, n);
-    
+    s1.name = "aman";
+    s1.age = 21;
+
+    s2.name = "rohan";
+    s2.age = 22;
+
+    s1.display();
+    s2.display();
 }
